@@ -1,0 +1,110 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Unity Projects\\CG\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8DEA1939-2CE4-81DD-1B76-426D2277C3BB}|Assembly-CSharp.csproj|E:\\Unity Projects\\CG\\assets\\scripts\\card manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DEA1939-2CE4-81DD-1B76-426D2277C3BB}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\card manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DEA1939-2CE4-81DD-1B76-426D2277C3BB}|Assembly-CSharp.csproj|E:\\Unity Projects\\CG\\assets\\scripts\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DEA1939-2CE4-81DD-1B76-426D2277C3BB}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DEA1939-2CE4-81DD-1B76-426D2277C3BB}|Assembly-CSharp.csproj|E:\\Unity Projects\\CG\\assets\\scripts\\sfx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DEA1939-2CE4-81DD-1B76-426D2277C3BB}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\sfx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DEA1939-2CE4-81DD-1B76-426D2277C3BB}|Assembly-CSharp.csproj|e:\\unity projects\\cg\\assets\\scripts\\uimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DEA1939-2CE4-81DD-1B76-426D2277C3BB}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\uimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Card.cs",
+              "DocumentMoniker": "E:\\Unity Projects\\CG\\Assets\\Scripts\\Card.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Card.cs",
+              "ToolTip": "E:\\Unity Projects\\CG\\Assets\\Scripts\\Card.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Card.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T13:24:14.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Sfx.cs",
+              "DocumentMoniker": "E:\\Unity Projects\\CG\\Assets\\Scripts\\Sfx.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Sfx.cs",
+              "ToolTip": "E:\\Unity Projects\\CG\\Assets\\Scripts\\Sfx.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Sfx.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T13:02:38.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UIManager.cs",
+              "DocumentMoniker": "E:\\Unity Projects\\CG\\Assets\\Scripts\\UIManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\UIManager.cs",
+              "ToolTip": "E:\\Unity Projects\\CG\\Assets\\Scripts\\UIManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\UIManager.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T12:35:17.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Card Manager.cs",
+              "DocumentMoniker": "E:\\Unity Projects\\CG\\Assets\\Scripts\\Card Manager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Card Manager.cs",
+              "ToolTip": "E:\\Unity Projects\\CG\\Assets\\Scripts\\Card Manager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Card Manager.cs",
+              "ViewState": "AQIAAC0AAAAAAAAAAAAjwEIAAAA2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T12:24:00.132Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 724,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

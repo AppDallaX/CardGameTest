@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0bc3476471996394da4ba09148590b76, type: 3}
+  m_Name: Level_2
+  m_EditorClassIdentifier: 
+  sprites:
+  - {fileID: 21300000, guid: f22f26db40b899d4b9f4ca9775dc9260, type: 3}
+  - {fileID: 21300000, guid: 39893b0d56b3395409c678d94dadea8b, type: 3}
+  - {fileID: 21300000, guid: 9510107e36d78144890ac73f696aeee7, type: 3}
+  - {fileID: 21300000, guid: fccc1eff5b3404649970b8f84a49f3a3, type: 3}
+  - {fileID: 21300000, guid: 44e33171939d0ac40bf5511e9aaaa77a, type: 3}
+  - {fileID: 21300000, guid: d2556db14815eb047a4acbb23d072364, type: 3}
+  - {fileID: 21300000, guid: ca2d34fbf9013ba48b43bc1b8c5a826e, type: 3}
+  - {fileID: 21300000, guid: eb91d5f6abfa7f34c84ab51d653a19b4, type: 3}
+  - {fileID: 21300000, guid: 7b45e7d247c175e438ef09d95cadf0e9, type: 3}
